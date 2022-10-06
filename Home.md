@@ -1,6 +1,6 @@
 ## Intro
 
-This is a clone of the World Historical gazetteer created by the MEHDIE project. 
+This is a clone of the [World Historical Gazetteer](https://github.com/WorldHistoricalGazetteer/whgazetteer) created by the [MEHDIE](http://mehdie.org) project. 
 
 We intend to add data-driven query interfaces and advanced entity resolution tools and populate this clone with Middle East datasets. 
 
