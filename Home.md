@@ -11,14 +11,14 @@ We intend to add data-driven query interfaces and advanced entity resolution too
 
 ## Generating the wikidata index
 
-### (Re)building a Wikidata index (02 Mar 2021; edits Nov 2022)
+### (Re)building a Wikidata index (02 Mar 2021; edits Nov 2022; latest MEHDIE version - Nov 2022)
 ===========================================================
 - uses https://github.com/maxlath/wikibase-dump-filter
 
 - Download latest JSON dump
 	$ wget -q https://dumps.wikimedia.org/wikidatawiki/entities/latest-all.json.bz2
-	- takes a couple hours (~62gb)
-	- latest was downloaded 24 Feb 2021
+	- takes a couple hours (~74gb)
+	- latest was downloaded 14 Nov 2022
 
 - extract everything with a location relation (P625; ~8m records) to a json-lines file
 	$ nohup cat latest-all.json.bz2 | bzcat | grep '"P625"' | wikibase-dump-filter  --simplify --claim P625 > p625_20210303.jsonl &
