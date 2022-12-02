@@ -8,13 +8,14 @@ We intend to add data-driven query interfaces and advanced entity resolution too
 - Run the commands in install.sh as sudo.
 - run pip install from the *requirements.txt* file. Not the requirements 397.txt file. Installed required packages on debian system
 - Create a local_settings.py file in the whg directory. You will need a sample of this file from us or from Karl Grossner at WHG. 
-
 ## Generating the wikidata index
 
 ### (Re)building a Wikidata index (02 Mar 2021; edits Nov 2022; latest MEHDIE version - Nov 2022)
 ===========================================================
 - uses https://github.com/maxlath/wikibase-dump-filter
-
+- run pip install from the *requirements.txt* file in the wikidata folder. 
+- install [wikibase-cli](https://github.com/maxlath/wikibase-cli#via-npm): `npm install -g wikibase-cli`
+- install [wikibase dump filter](https://www.npmjs.com/package/wikibase-dump-filter#install) `npm install -g wikibase-dump-filter`
 - Download latest JSON dump
 	$ wget -q https://dumps.wikimedia.org/wikidatawiki/entities/latest-all.json.bz2
 	- takes a couple hours (~74gb)
