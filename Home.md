@@ -37,10 +37,27 @@ We intend to add data-driven query interfaces and advanced entity resolution too
 	$ nohup cat latest-all.json.bz2 | bzcat | grep '"Q486972"'| wikibase-dump-filter  --simplify --claim 'P31:Q486972&~P625' > idx_settlements_noloc.jsonl
 
 - rebuild wd index
-	$ python wd_in_server.py {filename} {idx}
-		idx_625_filtered_yyyymmdd.jsonl
-		idx_archaeo_yyyymmdd.jsonl
-		idx_settlements_noloc.jsonl
+	$ python wd_in_server.py 
+                {filename} {idx}
+		idx_625_filtered_yyyymmdd.jsonl   wd_yyyymm
+		idx_archaeo_yyyymmdd.jsonl    wd_yyyymm
+		idx_settlements_noloc.jsonl    wd_yyyymm
+- To update the alias and set the wd alias to this new version you need to see where the old alias is pointing, remove it and set the new alias. You can do that with the following three commands:
+
+`curl -XGET 'http://localhost:9200/_cat/indices?'`
+
+
+```
+curl -XPOST "http://localhost:9200/_aliases" -H 'Content-Type: application/json' 
+     -d' {"actions" : [{"remove" : { "index" : "wd_202211”, "alias" : "wd" } }]}'
+```
+
+
+```
+curl -XPOST "http://localhost:9200/_aliases" -H 'Content-Type: application/json' 
+     -d' {"actions" : [{"add" : { "index" : "wd_202212", "alias" : "wd" } }]}'
+```
+
 
 
 ### MISC NOTES re: above
