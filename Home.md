@@ -42,6 +42,19 @@ We intend to add data-driven query interfaces and advanced entity resolution too
 		idx_625_filtered_yyyymmdd.jsonl   wd_yyyymm
 		idx_archaeo_yyyymmdd.jsonl    wd_yyyymm
 		idx_settlements_noloc.jsonl    wd_yyyymm
+- Test if it worked: `curl -XGET 'http://localhost:9200/wd_202212/_count?pretty'` response should be something like this:
+```
+{
+  "count" : 290398,
+  "_shards" : {
+    "total" : 5,
+    "successful" : 5,
+    "skipped" : 0,
+    "failed" : 0
+  }
+}
+```
+
 - To update the alias and set the wd alias to this new version you need to see where the old alias is pointing, remove it and set the new alias. You can do that with the following three commands:
 
 `curl -XGET 'http://localhost:9200/_cat/indices?'`
