@@ -12,3 +12,15 @@ We intend to add data-driven query interfaces and advanced entity resolution too
 ## Generating the wikidata index
 
 See [here](generating_wikidata_index)
+
+## Deploying a new version
+
+The system is installed on a google cloud VM. Deployment instructions are [here](https://github.com/UHaifa-IS/whgazetteer-mehdie/blob/main/Deployment_Info.md)
+
+## Making a dataset public
+
+* The system is backed by a POSTGRESQL database hosted on Google Cloud SQL at `islam-db:europe-west4:mehdiepostgis10-main`
+
+* To connect, install google cloud SQL proxy and run cloud-sql-proxy --port 5432 islam-db:europe-west4:mehdiepostgis10-main 
+
+* Then you can connect to the database with a local GUI like DBeaver and update the **public** boolean field in the **datasets** table. 
