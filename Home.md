@@ -1,6 +1,6 @@
 ## Intro
 
-This is a clone of the [World Historical Gazetteer](https://github.com/WorldHistoricalGazetteer/whgazetteer) created by the [MEHDIE](http://mehdie.org) project. 
+This project a clone of the [World Historical Gazetteer](https://github.com/WorldHistoricalGazetteer/whgazetteer) created by the [MEHDIE](http://mehdie.org) project. 
 
 We intend to add data-driven query interfaces and advanced entity resolution tools and populate this clone with Middle East datasets. 
 
@@ -24,3 +24,8 @@ The system is installed on a google cloud VM. Deployment instructions are [here]
 * To connect, install google cloud SQL proxy and run cloud-sql-proxy --port 5432 islam-db:europe-west4:mehdiepostgis10-main 
 
 * Then you can connect to the database with a local GUI like DBeaver and update the **public** boolean field in the **datasets** table. 
+
+## Models
+
+For places we are using the LP-TSV model from WHG: https://github.com/LinkedPasts/linked-places-format
+For people we are developing our own model [here](people-tsv-model)
