@@ -29,3 +29,5 @@ The system is installed on a google cloud VM. Deployment instructions are [here]
 
 For places we are using the LP-TSV model from WHG: https://github.com/LinkedPasts/linked-places-format
 For people we are developing our own model [here](people-tsv-model)
+
+Our Knowledge Graph representation is being constructed. Details will follow [here](Knowledge-Graph-Representation).
